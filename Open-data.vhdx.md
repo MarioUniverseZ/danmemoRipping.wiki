@@ -26,4 +26,4 @@ Most of the danmemo-related files are under `\data\com.danmemo\files\contents` p
 
 ◀️Prev: [Find `data.vhdx`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Find-data.vhdx)
 
-▶️Next: Card Portraits | Voice Files | Battle Animation Files
+▶️Next: [Card Portraits](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits) | Voice Files | Battle Animation Files
