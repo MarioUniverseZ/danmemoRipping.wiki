@@ -4,6 +4,6 @@
 - [Open data.vhdx](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Open-data.vhdx)
 
 ### Ripping
-- Card Portraits
+- [Card Portraits](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits)
 - Voice Files
 - Battle Animation Files
