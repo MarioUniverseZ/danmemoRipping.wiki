@@ -1,0 +1,1 @@
+Next▶️: [Open ```data.vhdx```](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Open-data.vhdx)
