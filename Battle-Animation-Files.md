@@ -5,7 +5,7 @@ Consists of 3 files: `.png`, `.atlas` and `.skel`.
 * `.skel`: spine-exclusive file in [XML format](https://dartsim.github.io/skel_file_format.html). Cannot be opened via notepad nor binary viewer.
 
 # Paths
-## Path: `\data\com.danmemo\files\contents\4\files\spine`
+## `\data\com.danmemo\files\contents\4\files\spine`
 The `4\files\spine` folder contains these subfolders:
 
 ### `spine\characterSpine`
@@ -28,3 +28,22 @@ Unfortunately, however, these files are not applicable to this tutorial.
 
 ## `\data\com.danmemo\files\contents\5\files\spine\enemySpine`
 Contains extended battle animation files from enemies.
+
+# Exporting animation as image files
+## Requirements
+- [GIMP](https://www.gimp.org/)(for transparent images)
+
+So first extract `.png`, `.atlas` and `.skel` files with the same filename anywhere.(I'm using `【覚醒の詩】レフィーヤ・ウィリディス` as example)
+
+![](https://cdn.discordapp.com/attachments/1106922465533366343/1142057583503482890/image.png)
+
+Then head to https://naganeko.pages.dev/spine-gif/, scroll down and change the size of the workspace(caps at 2000x2000) and hit 'Regen workspace'. When the website asks to change the workspace or not, click `Confirm`.
+
+![](https://cdn.discordapp.com/attachments/1106922465533366343/1142056762992758804/image.png)
+
+Import these 3 files via the `Add Skeleton` button or drag & drop into the gray area.
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142058640912687254/image.png?width=563&height=360)
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142058641290166392/image.png?width=613&height=360)
+
