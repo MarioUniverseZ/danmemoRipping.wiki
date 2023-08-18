@@ -41,9 +41,12 @@ Then head to https://naganeko.pages.dev/spine-gif/, scroll down and change the s
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142056762992758804/image.png)
 
-Import these 3 files via the `Add Skeleton` button or drag & drop into the gray area.
+Import these 3 files via the `Add Skeleton` button or drag & drop into the gray area, then you'll see the character(Lefiya) in it.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142058640912687254/image.png?width=563&height=360)
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142058641290166392/image.png?width=613&height=360)
 
+![](https://media.discordapp.net/attachments/1106922465533366343/1142061655736467538/image.png)
+
+The selectable list next to the `Play` button is the motion list, you can preview and see the animations you want. Click the `Add Motion` button if you want to export this motion into the image file. Once the motion(s) you want is(are) decided, adjust the image scale(the blue rectangle) and the GIF bound to a reasonable size(the red rectangle). Slide the bar above the motion list to check if the sprite/animation exceeds the GIF bound. Once done, 
