@@ -24,29 +24,29 @@ Contains 2D animation files used in `INTERACT` section and the profile.
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142045314040205424/image.png?width=854&height=480)
 
 
-The filename structure is the same as `3\files\character`'s with additional png files associated with the costume(which the filename ended with `2` or `3` for extended costume files).
+The filename structure is the same as `3\files\character`'s with additional png files associated with the costume(which the filename ends with `2` or `3` for extended costume files).
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142048890661650472/image.png)
 
-Unfortunately, however, these files are not applicable to this tutorial.(See ⚠️Note below)
+Unfortunately, however, these files are not applicable to this tutorial.(See [⚠️Note](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Battle-Animation-Files#%EF%B8%8Fnote) below)
 
 ## `\data\com.danmemo\files\contents\5\files\spine\enemySpine`
-Contains extended battle animation files from enemies.
+Contains extended battle animation files from enemies.(Notice that the number after `contents` is `5` instead of `4`)
 
 # Exporting animation as image files
 ## Exporting image with transparent background
 ### Requirements
 - [GIMP](https://www.gimp.org/)
 
-So first extract `.png`, `.atlas` and `.skel` files with the same filename anywhere.(I'm using `【覚醒の詩】レフィーヤ・ウィリディス` as example)
+So first extract `.png`, `.atlas` and `.skel` files with the same filename anywhere.(I'm using `【覚醒の詩】レフィーヤ・ウィリディス` for example)
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142057583503482890/image.png)
 
-Then head to https://naganeko.pages.dev/spine-gif/ , scroll down and change the size of the workspace(caps at 2000x2000) and hit 'Regen workspace'. When the website asks to change the workspace or not, click `Confirm`.
+Then head to https://naganeko.pages.dev/spine-gif/ , scroll down and change the size of the workspace(caps at 2000x2000) and hit `Regen workspace`. When the website asks to change the workspace or not, click `Confirm`.
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142056762992758804/image.png)
 
-Import these 3 files via the `Add Skeleton` button or drag & drop into the gray area, then you'll see the character(Lefiya) in it.
+Import these 3 files either via the `Add Skeleton` button or drag & drop into the gray area, then you'll see the character(Lefiya) in it.
 
 (If you wanna reopen the file just refresh the website and re-import the files. don't click the `Reload` button, it just duplicates the character)
 
@@ -56,11 +56,11 @@ Import these 3 files via the `Add Skeleton` button or drag & drop into the gray 
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142061655736467538/image.png)
 
-The selectable list next to the `Play` button is the motion list, you can preview and see the animations you want. Click the `Add Motion` button if you want to export this motion into the image file. (the order matters!)
+The selectable menu next to the `Play` button is the motion menu, you can preview and see the animations you want. Click the `Add Motion` button to add the desired animation into motion list if you want to export this motion into the image file.(the order matters!)
 
-Once the motion(s) you want is(are) decided, adjust the image scale(the blue rectangle) and the GIF bound to a reasonable size(the red rectangle). Slide the bar above the motion list to check if the sprite/animation exceeds the GIF bound.
+Once the motion(s) you want is(are) decided, adjust the image scale(the blue rectangle) and the GIF bound to a reasonable size(the red rectangle). Slide the bar above the motion list to check if the sprite/animation fits the GIF bound.
 
-Once done, select the split method as `Delay Per Frame` and adjust the delay(in milliseconds) between frames(I usually use 30) then hit `Generate Frame`(in this tutorial I add `variable_chant` then `attack` so it looks like do buff motion first and then attack). The website shows all images frame-by-frame.
+Once done, select the split method as `Delay Per Frame` and adjust the delay(in milliseconds) between frames(I usually use 30ms) then hit `Generate Frame`(in this tutorial I add `variable_chant` then `attack` so it looks like do buff motion first and then attack). The website shows all images frame-by-frame.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142069880150052894/image.png?width=720&height=142)
 
@@ -83,11 +83,13 @@ The final output would look like this:
 And nice! You've got the transparent animation GIF files!
 
 ## Exporting image with white background(non-transparent)
-Once finished configuring the scale and GIF bound, adjust the frame delay to the value you chose and hit `Generate`(it also take time to process).
+Once finished configuring the scale and GIF bound, adjust the frame delay to the value you chose and hit `Generate`(it also takes time to process). You will see the preview image with white background.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142077863563120720/image.png?width=462&height=338)
 
-You will see the preview image with white background. Once done, hit `Save` The final output would look like this:
+Once done, hit `Save`.
+
+The final output would look like this:
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142079531214180463/1041018024_mix_75_30_20230818-204524.gif?width=610&height=338)
 
