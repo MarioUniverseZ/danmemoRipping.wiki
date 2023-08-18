@@ -11,8 +11,12 @@ The `4\files\spine` folder contains these subfolders:
 ### `spine\characterSpine`
 Contains battle animation files for all controllable characters. The filename structure is the same as `3\files\character`'s.
 
+![](https://media.discordapp.net/attachments/1106922465533366343/1142085478556901448/helga_idle_action.gif)
+
 ### `spine\enemySpine`
-Contains basic battle animation files from enemies. 
+Contains basic battle animation files from enemies.
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142084762882809966/dark.gif?width=465&height=485)<br>(yes, this one is in enemySpine folder)
 
 ### `spine\realCharacterSpine`
 Contains 2D animation files used in `INTERACT` section and the profile.
