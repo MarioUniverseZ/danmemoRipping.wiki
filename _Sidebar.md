@@ -9,4 +9,4 @@
 ## Ripping
 - [Card Portraits](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits)
 - Voice Files
-- Battle Animation Files
+- [Battle Animation Files](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Battle-Animation-Files)
