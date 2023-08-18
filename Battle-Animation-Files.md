@@ -15,7 +15,7 @@ Contains battle animation files for all controllable characters. The filename st
 Contains basic battle animation files from enemies. 
 
 ### `spine\realCharacterSpine`
-Contains 2D animation files used in `INTERACT` section and the profile. 
+Contains 2D animation files used in `INTERACT` section and the profile.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142045314040205424/image.png?width=854&height=480)
 
@@ -24,7 +24,7 @@ The filename structure is the same as `3\files\character`'s with additional png 
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142048890661650472/image.png)
 
-Unfortunately, however, these files are not applicable to this tutorial.
+Unfortunately, however, these files are not applicable to this tutorial.(See ⚠️Note below)
 
 ## `\data\com.danmemo\files\contents\5\files\spine\enemySpine`
 Contains extended battle animation files from enemies.
@@ -38,7 +38,7 @@ So first extract `.png`, `.atlas` and `.skel` files with the same filename anywh
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142057583503482890/image.png)
 
-Then head to https://naganeko.pages.dev/spine-gif/, scroll down and change the size of the workspace(caps at 2000x2000) and hit 'Regen workspace'. When the website asks to change the workspace or not, click `Confirm`.
+Then head to https://naganeko.pages.dev/spine-gif/ , scroll down and change the size of the workspace(caps at 2000x2000) and hit 'Regen workspace'. When the website asks to change the workspace or not, click `Confirm`.
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142056762992758804/image.png)
 
@@ -52,15 +52,17 @@ Import these 3 files via the `Add Skeleton` button or drag & drop into the gray 
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142061655736467538/image.png)
 
-The selectable list next to the `Play` button is the motion list, you can preview and see the animations you want. Click the `Add Motion` button if you want to export this motion into the image file(the order matters!).
+The selectable list next to the `Play` button is the motion list, you can preview and see the animations you want. Click the `Add Motion` button if you want to export this motion into the image file. (the order matters!)
 
 Once the motion(s) you want is(are) decided, adjust the image scale(the blue rectangle) and the GIF bound to a reasonable size(the red rectangle). Slide the bar above the motion list to check if the sprite/animation exceeds the GIF bound.
 
-Once done, select the split method as `Delay Per Frame` and adjust the delay(in milliseconds) between frames(I usually use 30) then hit `Generate Frame`(in this tutorial I add `variable_chant` then `attack` so it looks like do buff motion first then attack). The website shows all images frame-by-frame.
+Once done, select the split method as `Delay Per Frame` and adjust the delay(in milliseconds) between frames(I usually use 30) then hit `Generate Frame`(in this tutorial I add `variable_chant` then `attack` so it looks like do buff motion first and then attack). The website shows all images frame-by-frame.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142069880150052894/image.png?width=720&height=142)
 
-Then click `Save as a ZIP`(you can check all the images again if some of them over the bound and you didn't notice). Once done, extract all the frame-by-frame images anywhere and run GIMP, choose `File` -> `Open As Layers`, select all extracted files and hit `Open`(it takes time to read all of them if the amount of images is massive). Once all the images are imported, the GIMP window would look like this:
+Then click `Save as a ZIP`(you can check all the images again if some of them over the bound and you didn't notice). Once done, extract all the frame-by-frame images anywhere.
+
+Run GIMP, choose `File` -> `Open As Layers`, select all extracted files and hit `Open`(it takes time to read all of them if the amount of images is massive). Once all the images are imported, the GIMP window would look like this:
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142072138132635689/image.png?width=642&height=338)
 
@@ -75,3 +77,19 @@ The final output would look like this:
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142075275476226190/example.gif?width=610&height=338)
 
 And nice! You've got the transparent animation GIF files!
+
+## Exporting image with white background(non-transparent)
+Once finished configuring the scale and GIF bound, adjust the frame delay to the value you chose and hit `Generate`(it also take time to process).
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142077863563120720/image.png?width=462&height=338)
+
+You will see the preview image with white background. Once done, hit `Save` The final output would look like this:
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142079531214180463/1041018024_mix_75_30_20230818-204524.gif?width=610&height=338)
+
+And that's pretty much it.
+
+## ⚠️Note
+* Both transparent and non-transparent images may look buggy at some subtle places, such as character's shoes gets reversed.
+* Non-transparent image may lose sprite(s) if it's/they're white(which can be seen on the output with the white background in this tutorial, you can see Lefiya attacks without any motion sprites).
+* If you import files from `spine\realCharacterSpine`, you will lose all facial details like this:<br>![](https://media.discordapp.net/attachments/1106922465533366343/1142081614235574454/image.png?width=717&height=459)
