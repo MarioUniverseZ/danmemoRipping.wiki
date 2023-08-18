@@ -30,7 +30,8 @@ Unfortunately, however, these files are not applicable to this tutorial.
 Contains extended battle animation files from enemies.
 
 # Exporting animation as image files
-## Requirements
+## Exporting image with transparent background
+### Requirements
 - [GIMP](https://www.gimp.org/)(for transparent images)
 
 So first extract `.png`, `.atlas` and `.skel` files with the same filename anywhere.(I'm using `【覚醒の詩】レフィーヤ・ウィリディス` as example)
@@ -49,4 +50,12 @@ Import these 3 files via the `Add Skeleton` button or drag & drop into the gray 
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142061655736467538/image.png)
 
-The selectable list next to the `Play` button is the motion list, you can preview and see the animations you want. Click the `Add Motion` button if you want to export this motion into the image file. Once the motion(s) you want is(are) decided, adjust the image scale(the blue rectangle) and the GIF bound to a reasonable size(the red rectangle). Slide the bar above the motion list to check if the sprite/animation exceeds the GIF bound. Once done, 
+The selectable list next to the `Play` button is the motion list, you can preview and see the animations you want. Click the `Add Motion` button if you want to export this motion into the image file(the order matters!).
+
+Once the motion(s) you want is(are) decided, adjust the image scale(the blue rectangle) and the GIF bound to a reasonable size(the red rectangle). Slide the bar above the motion list to check if the sprite/animation exceeds the GIF bound.
+
+Once done, select the split method as `Delay Per Frame` and adjust the delay(in milliseconds) between frames(I usually use 30) then hit `Generate Frame`(in this tutorial I add `variable_chant` then `attack` so it looks like do buff motion first then attack). The website shows all images frame-by-frame.
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142069880150052894/image.png?width=720&height=142)
+
+Then click `Save as a ZIP`(you can check all the images again if some of them over the bound and you didn't notice). Once done, extract all the frame-by-frame images anywhere and run GIMP, choose `File` -> `Open As Layers`, select all extracted files and hit `Open`(it takes time to read all of them if the amount of images is massive).
