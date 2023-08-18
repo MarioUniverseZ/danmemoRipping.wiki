@@ -4,6 +4,7 @@
 - [Find data.vhdx](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Find-data.vhdx)
 - [Open data.vhdx](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Open-data.vhdx)
 ### iOS
+- ```Help Wanted```
 
 ## Ripping
 - [Card Portraits](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits)
