@@ -44,6 +44,8 @@ Then head to https://naganeko.pages.dev/spine-gif/, scroll down and change the s
 
 Import these 3 files via the `Add Skeleton` button or drag & drop into the gray area, then you'll see the character(Lefiya) in it.
 
+(If you wanna reopen the file just refresh the website and re-import the files. don't click the `Reload` button, it just duplicates the character)
+
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142058640912687254/image.png?width=563&height=360)
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142058641290166392/image.png?width=613&height=360)
@@ -58,4 +60,18 @@ Once done, select the split method as `Delay Per Frame` and adjust the delay(in 
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142069880150052894/image.png?width=720&height=142)
 
-Then click `Save as a ZIP`(you can check all the images again if some of them over the bound and you didn't notice). Once done, extract all the frame-by-frame images anywhere and run GIMP, choose `File` -> `Open As Layers`, select all extracted files and hit `Open`(it takes time to read all of them if the amount of images is massive).
+Then click `Save as a ZIP`(you can check all the images again if some of them over the bound and you didn't notice). Once done, extract all the frame-by-frame images anywhere and run GIMP, choose `File` -> `Open As Layers`, select all extracted files and hit `Open`(it takes time to read all of them if the amount of images is massive). Once all the images are imported, the GIMP window would look like this:
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142072138132635689/image.png?width=642&height=338)
+
+Then choose `File` -> `Export As...` and select the file type to `GIF` then hit `Export`. You will see the window below:
+
+![](https://cdn.discordapp.com/attachments/1106922465533366343/1142075060912394290/image.png)
+
+Leave `As Animation` checked, change delay to 30ms(the number you decided from the spine->gif website just now) and select frame disposal method to `One frame per layer(replace)` then hit `Export`.
+
+The final output would look like this:
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142075275476226190/example.gif?width=610&height=338)
+
+And nice! You've got the transparent animation GIF files!
