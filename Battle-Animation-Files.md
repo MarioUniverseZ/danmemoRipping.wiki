@@ -36,7 +36,7 @@ Contains extended battle animation files from enemies.
 # Exporting animation as image files
 ## Exporting image with transparent background
 ### Requirements
-- [GIMP]
+- [GIMP](https://www.gimp.org/)
 
 So first extract `.png`, `.atlas` and `.skel` files with the same filename anywhere.(I'm using `【覚醒の詩】レフィーヤ・ウィリディス` as example)
 
