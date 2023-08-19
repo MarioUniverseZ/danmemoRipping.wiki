@@ -74,25 +74,25 @@ These images are shown when you use special attacks in a battle.
 
 # Appendix
 ## Character Number Table
-| Hundreds<br> and<br> Tens |  0   |  1   |  2  |  3   |  4   |  5   |  6   |  7   |  8   |  9   |
-|:------------------------- |:----:|:----:|:---:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| 00                        | NULL |      |     |      |      |      |      |      |      |      |
-| 01                        | Text |      |     |      |      |      |      |      |      |      |
-| 02                        | Text |      |     |      |      |      |      |      |      |      |
-| 03                        | Text |      |     |      |      |      |      |      |      |      |
-| 04                        | Text |      |     |      |      |      |      |      |      |      |
-| 05                        | Text |      |     |      |      |      |      |      |      |      |
-| 06                        | Text |      |     |      |      |      |      |      |      |      |
-| 07                        | Text |      |     |      |      |      |      |      |      |      |
-| 08                        | Text |      |     |      |      |      |      |      |      |      |
-| 09                        | Text |      |     |      |      |      |      |      |      |      |
-| 10                        | Text |      |     |      |      |      |      |      |      |      |
-| 11                        | Text |      |     |      |      |      |      |      |      |      |
-| 12                        | Text |      |     |      |      |      |      |      |      |      |
-| 13                        | Text |      |     |      |      |      |      |      |      |      |
-| 14                        | Text |      |     |      |      |      |      |      |      |      |
-| 50                        | Text | NULL |     | NULL |      |      | NULL |      |      |      |
-| 51                        | NULL |      |     | NULL | NULL |      |      |      |      |      |
-| 52                        | Text |      |     |      |      |      |      |      |      |      |
-| 53                        | Text |      |     |      |      |      |      |      |      |      |
-| 54                        | Text |      |     | NULL | NULL | NULL | NULL | NULL | NULL | NULL |
+| Hundreds<br> and<br> Tens |  0   |  1   |  2   |  3   |  4   |  5   |  6   |  7   |  8   |  9   |
+|:------------------------- |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+| 00                        | NULL |      |      |      |      |      |      |      |      |      |
+| 01                        | Text |      |      |      |      |      |      |      |      |      |
+| 02                        | Text |      |      | NULL |      |      |      |      |      |      |
+| 03                        | Text |      |      |      |      |      |      |      |      |      |
+| 04                        | Text |      |      |      |      |      |      |      |      |      |
+| 05                        | Text |      |      |      |      |      |      |      |      |      |
+| 06                        | Text |      |      |      | NULL | NULL |      |      | NULL | NULL |
+| 07                        | NULL | NULL |      |      | NULL | NULL |      | NULL |      |      |
+| 08                        | Text |      |      |      |      |      |      |      |      |      |
+| 09                        | Text |      |      |      |      |      |      |      |      |      |
+| 10                        | Text |      |      |      |      |      |      |      |      |      |
+| 11                        | Text |      |      |      |      |      |      |      |      |      |
+| 12                        | Text |      |      |      |      |      | NULL |      |      |      |
+| 13                        | Text |      |      |      |      |      |      |      |      |      |
+| 14                        | Text |      | NULL | NULL |      |      | NULL |      |      |      |
+| 50                        | Text | NULL |      | NULL |      |      | NULL |      |      |      |
+| 51                        | NULL |      |      | NULL | NULL |      |      |      |      |      |
+| 52                        | Text |      |      |      |      |      |      |      |      |      |
+| 53                        | Text |      |      |      |      |      |      |      |      |      |
+| 54                        | Text |      |      | NULL | NULL | NULL | NULL | NULL | NULL | NULL |
