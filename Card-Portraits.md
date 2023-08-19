@@ -8,17 +8,17 @@ The ```3\files\character``` folder contains these subfolders:
 ### `character\draw`
 These images are usually shown on the daily login bonus board, with 11 files in total.
 
-Filename scheme:
+#### Filename Scheme
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142390603481616444/image.png)
 
 * red: no meaning
-* blue: character number
+* blue: character number(see [appendix](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits#appendix) at the bottom)
 
 ### `character\lottery`
 Consists of images for all drawable adventurers and assistants. Note that some of the card files may locate in `1\files\character\lottery` or `2\files\character\lottery`.
 
-Filename scheme:
+#### Filename Scheme
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142393929514364928/image.png)
 * gray: says it's a image set for drawable cards
@@ -44,7 +44,17 @@ For a single drawable card, it may contain 9, 10 or 11 files:
 * `white`
 
 ### `character\portrait`
-Consists of 2 images for all characters. They also have a correspond `.plist` file for configuring the properties of the image.
+Consists of folders for all characters.
+
+#### Filename Scheme
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142407354676166758/image.png)
+
+* gray: says it's a image set for character when talking to each other
+* red: no meaning
+* blue: character number
+
+These folders include 2 image files and a correspond `.plist` file for configuring the properties of the images.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142401719435796551/image.png)
 
@@ -53,6 +63,14 @@ Consists of 2 images for all characters. They also have a correspond `.plist` fi
 
 ### `character\special_attack_label`
 These images are shown when you use special attacks in a battle.
+
+#### Filename Scheme
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142408698443083796/image.png)
+
+* red: no meaning
+* blue: character number
+* green: which card of the character
 
 # Appendix
 ## Character Number Table
