@@ -1,8 +1,8 @@
 # Files
 Consists of 3 files: `.png`, `.atlas` and `.skel`.
 * `.png`: the image of the costume separated by its parts.
-* `.atlas`: configures the movements and position of the separated costume parts. Can be opened via notepad.
-* `.skel`: spine-exclusive file in [XML format](https://dartsim.github.io/skel_file_format.html). Cannot be opened via notepad nor binary viewer.
+* `.atlas`: configures the movements and position of separated costume parts. Can be opened via notepad.
+* `.skel`: spine-exclusive file in [XML format](https://dartsim.github.io/skel_file_format.html). Cannot be opened neither via notepad nor binary viewer.
 
 # Paths
 ## `\data\com.danmemo\files\contents\4\files\spine`
@@ -16,7 +16,7 @@ Contains battle animation files for all controllable characters. The filename st
 ### `spine\enemySpine`
 Contains basic battle animation files from enemies.
 
-![](https://media.discordapp.net/attachments/1106922465533366343/1142084762882809966/dark.gif?width=465&height=485)<br>(yes, this one is in enemySpine folder)
+![](https://media.discordapp.net/attachments/1106922465533366343/1142084762882809966/dark.gif?width=465&height=485)<br>(yes, this one is in `enemySpine` folder)
 
 ### `spine\realCharacterSpine`
 Contains 2D animation files used in `INTERACT` section and the profile.
@@ -31,7 +31,7 @@ The filename structure is the same as `3\files\character`'s with additional png 
 Unfortunately, however, these files are not applicable to this tutorial.(See [⚠️Note](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Battle-Animation-Files#%EF%B8%8Fnote) below)
 
 ## `\data\com.danmemo\files\contents\5\files\spine\enemySpine`
-Contains extended battle animation files from enemies.(Notice that the number after `contents` is `5` instead of `4`)
+Contains extended battle animation files from enemies. (Notice that the number after `contents` is `5` instead of `4`)
 
 # Exporting animation as image files
 ## Exporting image with transparent background
@@ -42,7 +42,7 @@ So first extract `.png`, `.atlas` and `.skel` files with the same filename anywh
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142057583503482890/image.png)
 
-Then head to https://naganeko.pages.dev/spine-gif/ , scroll down and change the size of the workspace(caps at 2000x2000) and hit `Regen workspace`. When the website asks to change the workspace or not, click `Confirm`.
+Then head to https://naganeko.pages.dev/spine-gif/ , scroll down and change the size of the workspace(it caps at 2000x2000) and hit `Regen workspace`. When the website asks to change the workspace or not, click `Confirm`.
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142056762992758804/image.png)
 
@@ -56,15 +56,15 @@ Import these 3 files either via the `Add Skeleton` button or drag & drop into th
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142061655736467538/image.png)
 
-The selectable menu next to the `Play` button is the motion menu, you can preview and see the animations you want. Click the `Add Motion` button to add the desired animation into motion list if you want to export this motion into the image file.(the order matters!)
+The selectable menu next to the `Play` button is the motion menu, you can preview and see the animations you want. Click the `Add Motion` button to add the desired animation into the motion list if you want to export this motion into the image file. (the order matters!)
 
-Once the motion(s) you want is(are) decided, adjust the image scale(the blue rectangle) and the GIF bound to a reasonable size(the red rectangle). Slide the bar above the motion list to check if the sprite/animation fits the GIF bound.
+Once the motions you want are decided, adjust the image scale(the blue rectangle) and the GIF bound to a reasonable size(the red rectangle). Slide the bar above the motion list to check if the sprite/animation fits the GIF bound.
 
 Once done, select the split method as `Delay Per Frame` and adjust the delay(in milliseconds) between frames(I usually use 30ms) then hit `Generate Frame`(in this tutorial I add `variable_chant` then `attack` so it looks like do buff motion first and then attack). The website shows all images frame-by-frame.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142069880150052894/image.png?width=720&height=142)
 
-Then click `Save as a ZIP`(you can check all the images again if some of them over the bound and you didn't notice). Once done, extract all the frame-by-frame images anywhere.
+Then click `Save as a ZIP`(you can check all the images again if some of them over the bound and you didn't notice). Once done, extract all frame-by-frame images anywhere.
 
 Run GIMP, choose `File` -> `Open As Layers`, select all extracted files and hit `Open`(it takes time to read all of them if the amount of images is massive). Once all the images are imported, the GIMP window would look like this:
 
@@ -95,7 +95,7 @@ The final output would look like this:
 
 And that's pretty much it.
 
-## ⚠️Note
+# ⚠️Note
 * Both transparent and non-transparent images may look buggy at some subtle places, such as character's shoes gets reversed.
 * Non-transparent image may lose sprite(s) if it's/they're white(which can be seen on the output with the white background in this tutorial, you can see Lefiya attacks without any motion sprites).
 * If you import files from `spine\realCharacterSpine`, you will lose all facial details like this:<br>![](https://media.discordapp.net/attachments/1106922465533366343/1142081614235574454/image.png?width=717&height=459)
