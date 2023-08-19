@@ -54,10 +54,11 @@ Consists of folders for all characters.
 * red: no meaning
 * blue: character number
 
-These folders include 2 image files and a correspond `.plist` file for configuring the properties of the images.
+These folders include 3 image files and a correspond `.plist` file for configuring the properties of the images.
 
-![](https://media.discordapp.net/attachments/1106922465533366343/1142401719435796551/image.png)
+![](https://media.discordapp.net/attachments/1106922465533366343/1142412132995055706/image.png)
 
+* `shadow`: the silhouette of the texture(some of the characters don't have this)
 * `texture`: the full view of the character. Shows when  talking to each other on the street and feeding CP items. It's also used on `INTERACT` section and the official japanese walkthrough website (`https://danmemo.boom-app.wiki/entry/characters-xxx`)
 * `thumbnail_square` 
 
