@@ -10,7 +10,7 @@ These images are usually shown on the daily login bonus board, with 11 files in 
 
 #### Filename Scheme
 
-![](https://media.discordapp.net/attachments/1106922465533366343/1142390603481616444/image.png)
+![](https://media.discordapp.net/attachments/1106922465533366343/1142416331799531540/image.png)
 
 * red: no meaning
 * blue: character number(see [appendix](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits#appendix) at the bottom)
