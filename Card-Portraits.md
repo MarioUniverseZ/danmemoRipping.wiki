@@ -77,8 +77,8 @@ These images are shown when you use special attacks in a battle.
 ## Character Number Table
 | Hundreds<br> and<br> Tens |  0   |  1   |  2   |  3   |  4   |  5   |  6   |  7   |  8   |  9   |
 |:------------------------- |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| 00                        | NULL |      |      |      |      |      |      |      |      |      |
-| 01                        | Text |      |      |      |      |      |      |      |      |      |
+| 00                        | NULL | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413417077014558/thumbnail_square.png) | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413417546797247/thumbnail_square.png) | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413418096230430/thumbnail_square.png) | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413418800877608/thumbnail_square.png) | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413419350327337/thumbnail_square.png) | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413419820093551/thumbnail_square.png) | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413420226957322/thumbnail_square.png) | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413420797362176/thumbnail_square.png) | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413421405540392/thumbnail_square.png) |
+| 01                        | ![](https://media.discordapp.net/attachments/1106922465533366343/1142413421879513141/thumbnail_square.png) |      |      |      |      |      |      |      |      |      |
 | 02                        | Text |      |      | NULL |      |      |      |      |      |      |
 | 03                        | Text |      |      |      |      |      |      |      |      |      |
 | 04                        | Text |      |      |      |      |      |      |      |      |      |
