@@ -23,7 +23,7 @@ Consists of images for all drawable adventurers and assistants. Note that some o
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142393929514364928/image.png)
 * gray: says it's a image set for drawable cards
 * red: no meaning
-* orange: adventurer or assistant. `1`=adventurer and `2`=assistant.
+* orange: adventurer or assistant. `1`=adventurer and `2`=assistant
 * green: character number
 * blue: which card of the character
 
@@ -54,10 +54,11 @@ Consists of folders for all characters.
 * red: no meaning
 * blue: character number
 
-These folders include 3 image files and a correspond `.plist` file for configuring the properties of the images.
+These folders include 4 image files and a correspond `.plist` file for configuring the properties of the images.
 
-![](https://media.discordapp.net/attachments/1106922465533366343/1142412132995055706/image.png)
+![](https://cdn.discordapp.com/attachments/1106922465533366343/1142425076021608578/image.png)
 
+* `loginbonus`: the image used on daily login screen(as far as I know, only Liliruca has this login bonus image)
 * `shadow`: the silhouette of the texture(some of the characters don't have this)
 * `texture`: the full view of the character. Shows when  talking to each other on the street and feeding CP items. It's also used on `INTERACT` section and the official japanese walkthrough website (`https://danmemo.boom-app.wiki/entry/characters-xxx`)
 * `thumbnail_square` 
