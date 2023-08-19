@@ -1,10 +1,11 @@
 # File
 `.png` format.
 
-# Path: `\data\com.danmemo\files\contents\3\files\character`
+# Path 
+## `\data\com.danmemo\files\contents\3\files\character`
 The ```3\files\character``` folder contains these subfolders:
 
-## `character\draw`
+### `character\draw`
 These images are usually shown on the daily login bonus board, with 11 files in total.
 
 Filename scheme:
@@ -14,8 +15,8 @@ Filename scheme:
 * red: no meaning
 * blue: character number
 
-## `character\lottery`
-Consists of images for all drawable adventurers and assistants.
+### `character\lottery`
+Consists of images for all drawable adventurers and assistants. Note that some of the card files may locate in `1\files\character\lottery` or `2\files\character\lottery`.
 
 Filename scheme:
 
@@ -27,6 +28,9 @@ Filename scheme:
 * blue: which card of the character
 
 For a single drawable card, it may contain 9, 10 or 11 files:
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142398499221151777/image.png)
+
 * `all_rectangle`: the full view of the card
 * `bustup_s`
 * `hex`: the image with hexagon mask. used for bonds to limit break a card at 6★ rank
@@ -39,6 +43,38 @@ For a single drawable card, it may contain 9, 10 or 11 files:
 * `thumbnail_square2`
 * `white`
 
-## `character\portrait`
-## `character\special_attack_label`
+### `character\portrait`
+Consists of 2 images for all characters. They also have a correspond `.plist` file for configuring the properties of the image.
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142401719435796551/image.png)
+
+* `texture`: the full view of the character. Shows when  talking to each other on the street and feeding CP items. It's also used on `INTERACT` section and the official japanese walkthrough website (`https://danmemo.boom-app.wiki/entry/characters-xxx`)
+* `thumbnail_square` 
+
+### `character\special_attack_label`
 These images are shown when you use special attacks in a battle.
+
+# Appendix
+## Character Number Table
+| Hundreds<br> and<br> Tens |  0   |  1   |  2  |  3   |  4   |  5   |  6   |  7   |  8   |  9   |
+|:------------------------- |:----:|:----:|:---:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+| 00                        | NULL |      |     |      |      |      |      |      |      |      |
+| 01                        | Text |      |     |      |      |      |      |      |      |      |
+| 02                        | Text |      |     |      |      |      |      |      |      |      |
+| 03                        | Text |      |     |      |      |      |      |      |      |      |
+| 04                        | Text |      |     |      |      |      |      |      |      |      |
+| 05                        | Text |      |     |      |      |      |      |      |      |      |
+| 06                        | Text |      |     |      |      |      |      |      |      |      |
+| 07                        | Text |      |     |      |      |      |      |      |      |      |
+| 08                        | Text |      |     |      |      |      |      |      |      |      |
+| 09                        | Text |      |     |      |      |      |      |      |      |      |
+| 10                        | Text |      |     |      |      |      |      |      |      |      |
+| 11                        | Text |      |     |      |      |      |      |      |      |      |
+| 12                        | Text |      |     |      |      |      |      |      |      |      |
+| 13                        | Text |      |     |      |      |      |      |      |      |      |
+| 14                        | Text |      |     |      |      |      |      |      |      |      |
+| 50                        | Text | NULL |     | NULL |      |      | NULL |      |      |      |
+| 51                        | NULL |      |     | NULL | NULL |      |      |      |      |      |
+| 52                        | Text |      |     |      |      |      |      |      |      |      |
+| 53                        | Text |      |     |      |      |      |      |      |      |      |
+| 54                        | Text |      |     | NULL | NULL | NULL | NULL | NULL | NULL | NULL |
