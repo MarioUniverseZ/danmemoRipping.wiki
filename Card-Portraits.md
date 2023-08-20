@@ -85,13 +85,13 @@ It consists of several image files and a a correspond `.plist` file for configur
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142816015969964085/image.png)
 
-* `red_blue.body`: the full view of the portrait (only displays at half-length)
-* `red_blue.[!body]`: all available expressions for this portrait focusing on the face only
+* `character_outfit.body`: the full view of the portrait (only displays at half-length)
+* `character_outfit.!body`: all available expressions for this portrait focusing on the face only
 
 If you want to use a specific portrait with individual expressions, it's better to cover the images manually.
 
 # ⚠️Note
-* Some of `.png` files may be contained as `RIFF` format(you can find it through the preview in PowerISO or read it via notepad). If you want to modify the image, convert it to a real .png file to get rid of the gray background if using PhotoShop CS6. (ignore this if using GIMP)<br>
+* Some of `.png` files may be contained as `RIFF` format(you can find it through the preview in PowerISO or read it via notepad). If you want to modify the image with RIFF header, convert it to a real .png file to get rid of the gray background if using PhotoShop CS6. (ignore this if using GIMP)<br>
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142822656341704714/image.png)
 
 # Appendix
