@@ -9,7 +9,6 @@ The ```3\files\character``` folder contains these subfolders:
 These images are usually shown on the daily login bonus board, with 11 files in total.
 
 #### Filename Scheme
-
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142416331799531540/image.png)
 
 * red: no meaning
@@ -19,7 +18,6 @@ These images are usually shown on the daily login bonus board, with 11 files in 
 Consists of images for all drawable adventurers and assistants. Note that some of the card files may locate in `1\files\character\lottery` or `2\files\character\lottery`.
 
 #### Filename Scheme
-
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142393929514364928/image.png)
 * gray: says it's a image set for drawable cards
 * red: no meaning
@@ -47,7 +45,6 @@ For a single drawable card, it may contain 9, 10 or 11 files:
 Consists of folders for all characters.
 
 #### Filename Scheme
-
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142407354676166758/image.png)
 
 * gray: says it's a image set for character when talking to each other
@@ -61,18 +58,41 @@ These folders include 4 image files and a correspond `.plist` file for configuri
 * `loginbonus`: the image used on daily login screen(as far as I know, only Liliruca has this login bonus image)
 * `shadow`: the silhouette of the texture(some of the characters don't have this)
 * `texture`: the full view of the character. Shows when  talking to each other on the street and feeding CP items. It's also used on `INTERACT` section and the official japanese walkthrough website (`https://danmemo.boom-app.wiki/entry/characters-xxx`)
-* `thumbnail_square` 
+* `thumbnail_square`
+
+If you want to see portraits with different outfits, check [`novel_portrait`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits/#2filescharacternovel_portrait) 
 
 ### `character\special_attack_label`
 These images are shown when you use special attacks in a battle.
 
 #### Filename Scheme
-
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142408698443083796/image.png)
 
 * red: no meaning
 * blue: character number
 * green: which card of the character
+
+## Miscellaneous
+### `2\files\character\novel_portrait`
+Consists of folders for all characters with a variety of outfits. These image files are used when watching a story.
+
+#### Filename Scheme
+![](https://media.discordapp.net/attachments/1106922465533366343/1142814351049379982/image.png)
+* red: character (three English letters with lower case, which the structure is the same as the voice file)
+* blue: outfit (inconsistent and trivial)
+
+It consists of several image files and a a correspond `.plist` file for configuring the properties of the images.
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1142816015969964085/image.png)
+
+* `red_blue.body`: the full view of the portrait (only displays at half-length)
+* `red_blue.[!body]`: all available expressions for this portrait focusing on the face only
+
+If you want to use a specific portrait with individual expressions, it's better to cover the images manually.
+
+# ⚠️Note
+* Some of `.png` files may be contained as `RIFF` format(you can find it through the preview in PowerISO or read it via notepad). If you want to modify the image, convert it to a real .png file to get rid of the gray background if using PhotoShop CS6. (ignore this if using GIMP)<br>
+![](https://media.discordapp.net/attachments/1106922465533366343/1142822656341704714/image.png)
 
 # Appendix
 ## Character Number Table
