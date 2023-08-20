@@ -1,3 +1,5 @@
+`data.vhdx` is where most of the files have appearance.
+
 Basically the file locates in ```C:\ProgramData\BlueStacks_nxt\Engine\Nougat[32|64]```, ```Nougat64``` for BS5 while ```Nougat32``` for BS4 by default.
 
 (If you can't find ```C:\ProgramData```, check ```Hidden Items```)
