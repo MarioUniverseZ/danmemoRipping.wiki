@@ -2,10 +2,10 @@
 ## Before Ripping
 ### BlueStacks 4 / BlueStacks 5
 - Find data.vhdx<br>
-[English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Find-data.vhdx) | 中文
+[English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Find-data.vhdx) | [中文](https://github.com/MarioUniverseZ/danmemoRipping/wiki/BlueStacks%E5%85%A7%E9%83%A8%E5%84%B2%E5%AD%98%E7%A9%BA%E9%96%93%E6%AA%94%E6%A1%88%E5%AD%98%E6%94%BE%E4%BD%8D%E5%9D%80)
 
 - Open data.vhdx<br>
-[English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Open-data.vhdx) | 中文
+[English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Open-data.vhdx) | [中文](https://github.com/MarioUniverseZ/danmemoRipping/wiki/%E9%96%8B%E5%95%9F.vhdx%E7%A1%AC%E7%A2%9F%E6%98%A0%E5%83%8F%E6%AA%94)
 
 ### iOS
 - ```Help Wanted```
