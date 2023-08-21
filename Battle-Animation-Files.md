@@ -2,14 +2,14 @@
 Consists of 3 files: `.png`, `.atlas` and `.skel`.
 * `.png`: the image of the costume separated by its parts.
 * `.atlas`: configures the movements and position of separated costume parts. Can be opened via notepad.
-* `.skel`: spine-exclusive file in [XML format](https://dartsim.github.io/skel_file_format.html). Cannot be opened neither via notepad nor binary viewer.
+* `.skel`: spine-exclusive file. Cannot be opened neither via notepad nor binary viewer.
 
 # Paths
 ## `\data\com.danmemo\files\contents\4\files\spine`
 The `4\files\spine` folder contains these subfolders:
 
 ### `spine\characterSpine`
-Contains battle animation files for all controllable characters. The filename structure is the same as `3\files\character`'s.
+Contains battle animation files for all controllable characters. The filename structure is the same as [`3\files\character`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits#character-number-table)'s.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142085478556901448/helga_idle_action.gif)
 
@@ -25,27 +25,33 @@ Contains basic battle animation files from enemies.
 * red: no meaning
 * blue: enemy type
     * `1` = monsters
-    * `2` = enemies in character shape. note that this outfit is exclusive when this character is an enemy, you can't get this outfit through gacha
+    * `2` = enemies in character shape. note that this costume is exclusive when this character is an enemy, you can't get this through the gacha section
     * `3` = enemies in character shape and this skin also exists in `3/character`
 * green: enemy number (different from the character number)
 * yellow: which species or outfit of the enemy
-
-(yes, this one is in `enemySpine` folder)
 
 ### `spine\realCharacterSpine`
 Contains 2D animation files used in `INTERACT` section and the profile.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142045314040205424/image.png?width=854&height=480)
 
+#### Filename Scheme
 
-The filename structure is the same as `3\files\character`'s with additional png files associated with the costume(which the filename ends with `2` or `3` for extended costume files).
+![](https://media.discordapp.net/attachments/1106922465533366343/1143019733772410890/image.png)
 
-![](https://cdn.discordapp.com/attachments/1106922465533366343/1142048890661650472/image.png)
+* red: no meaning
+* blue: character number, same as `3\files\character`
+* green: the number of the costume of the character
+* yellow: extended image files for this costume, ends with `2` or `3`
 
-Unfortunately, however, these files are not applicable to this tutorial.(See [⚠️Note](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Battle-Animation-Files#%EF%B8%8Fnote) below)
+Unfortunately, however, **these files are not applicable to this tutorial**.(See [⚠️Note](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Battle-Animation-Files#%EF%B8%8Fnote) below)
 
 ## `\data\com.danmemo\files\contents\5\files\spine\enemySpine`
-Contains extended battle animation files from enemies. (Notice that the number after `contents` is `5` instead of `4`)
+Contains extended battle animation files from enemies. (Notice that the number after `contents` is `5` instead of `4`)<br>
+![](https://media.discordapp.net/attachments/1106922465533366343/1142084762882809966/dark.gif?width=465&height=485)<br>
+(yes, this one is in `enemySpine` folder)
+
+Filename scheme is the same as `spine\enemySpine`'s.
 
 # Exporting animation as image files
 ## Exporting image with transparent background
