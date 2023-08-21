@@ -1,4 +1,5 @@
 # Table Of Contents
+## [Home](https://github.com/MarioUniverseZ/danmemoRipping/wiki)
 ## Before Ripping
 ### BlueStacks 4 / BlueStacks 5
 - Find data.vhdx<br>
