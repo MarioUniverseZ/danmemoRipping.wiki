@@ -2,7 +2,7 @@
 `.ogg` format.
 
 # Path
-## \data\com.danmemo\files\contents\3\files\sound\voice
+## `\data\com.danmemo\files\contents\3\files\sound\voice`
 The folder classifies the character with 3 lower-case English letters, which is the same as [`2\files\character\novel_portrait`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits)'s.
 
 (There are still few characters that are not being classified yet. If you know something isn't here, drop a new post at [issues tab](https://github.com/MarioUniverseZ/danmemoRipping/issues))
@@ -137,74 +137,74 @@ The folder classifies the character with 3 lower-case English letters, which is 
 
 ### m
 
-#### men (瑪瑙)
+#### men (Menou)
 
-#### mia (蜜雅‧古蘭多)
+#### mia (Mia Grand)
 
-#### mkt (倭‧命)
+#### mkt (Yamato Mikoto)
 
-#### mla (梅莉亞)
+#### mla (Melia)
 
-#### mom (桃子)
+#### mom (Momo)
 
 ### o
 
-#### ogm (鳶一折紙)
+#### ogm (Origami Tobiichi)
 
-#### ott (奧它)
+#### ott (Ottarl)
 
-#### ouk (鹿島‧櫻花)
+#### ouk (Kashima Ouka)
 
 ### r
 
-#### rau (勞爾‧諾德)
+#### rau (Raul Nord)
 
-#### ray (蕾依)
+#### ray (Ray)
 
-#### rev (芮薇絲)
+#### rev (Revis)
 
-#### rdr (利達立)
+#### rdr (Riddari)
 
-#### rid (里德)
+#### rid (Lyd)
 
-#### riv (里維莉雅‧利歐斯‧阿爾弗)
+#### riv (Riveria Ljos Alf)
 
-#### ryr (琉露)
+#### ryr (Ryulu)
 
-#### ryu (琉‧璃昂)
+#### ryu (Ryu Lion)
 
 ### t
 
-#### tal (塔露維)
+#### tal (Talvi)
 
-#### thl (琪路莉露)
+#### thl (Thillelille)
 
-#### tkm (建御雷)
+#### tkm (Takemikazuchi)
 
-#### tna (蒂奧娜‧席呂特)
+#### tna (Tiona Hiryute)
 
-#### tne (蒂奧涅‧席呂特)
+#### tne (Tione Hiryute)
 
-#### tok (夜刀神十香)
+#### tok (Touka Yatogami)
 
-#### tsu (椿‧柯布蘭德)
+#### tsu (Tsubaki Collbrande)
 
 ### v
 
-#### val (瓦蕾塔)
+#### val (Valletta Grede)
 
 ### w
 
-#### wel (韋爾夫‧克羅佐)
+#### wel (Welf Crozzo)
 
-#### wes (維斯塔)
+#### wes (Vesta)
 
-#### wne (薇妮)
+#### wne (Wiene)
 
 ### y
 
-#### yur (尤里)
+#### yur (Yuri)
 
 ### z
 
-#### zrd (查爾多)
+#### zrd (Zard)
