@@ -58,7 +58,7 @@ Filename scheme is the same as `spine\enemySpine`'s.
 ### Requirements
 - [GIMP](https://www.gimp.org/)
 
-So first extract `.png`, `.atlas` and `.skel` files with the same filename anywhere.(I'm using `【覚醒の詩】レフィーヤ・ウィリディス` for example)
+So first extract `.png`, `.atlas` and `.skel` files with the same filename anywhere.(I'm using `【Song of Awakening】Lefiya Viridis` for example)
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142057583503482890/image.png)
 
