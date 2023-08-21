@@ -13,7 +13,7 @@
 
 ## Ripping
 - Card Portraits<br>
-[English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits) | 中文
+[English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits) | [中文](https://github.com/MarioUniverseZ/danmemoRipping/wiki/%E8%A7%92%E8%89%B2%E5%8D%A1%E9%9D%A2%E7%9B%B8%E9%97%9C)
 
 - Voice Files<br>
 [English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Voice-Files) | [中文](https://github.com/MarioUniverseZ/danmemoRipping/wiki/%E8%A7%92%E8%89%B2%E8%81%B2%E9%9F%B3%E7%9B%B8%E9%97%9C)
