@@ -16,7 +16,21 @@ Contains battle animation files for all controllable characters. The filename st
 ### `spine\enemySpine`
 Contains basic battle animation files from enemies.
 
-![](https://media.discordapp.net/attachments/1106922465533366343/1142084762882809966/dark.gif?width=465&height=485)<br>(yes, this one is in `enemySpine` folder)
+![](https://media.discordapp.net/attachments/1106922465533366343/1143013636663677030/spider.gif?width=375&height=255)
+
+#### Filename Scheme
+
+![](https://media.discordapp.net/attachments/1106922465533366343/1143014768127524884/image.png)
+
+* red: no meaning
+* blue: enemy type
+    * `1` = monsters
+    * `2` = enemies in character shape. note that this outfit is exclusive when this character is an enemy, you can't get this outfit through gacha
+    * `3` = enemies in character shape and this skin also exists in `3/character`
+* green: enemy number (different from the character number)
+* yellow: which species or outfit of the enemy
+
+(yes, this one is in `enemySpine` folder)
 
 ### `spine\realCharacterSpine`
 Contains 2D animation files used in `INTERACT` section and the profile.
