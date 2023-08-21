@@ -80,7 +80,7 @@ Consists of folders for all characters with a variety of outfits. These image fi
 
 #### Filename Scheme
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142814351049379982/image.png)
-* red: character (three English letters with lower case, which the structure is the same as the voice file)
+* red: character (three English letters with lower case, which the structure is the same as [the voice file](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Voice-Files))
 * blue: outfit (inconsistent and trivial)
 
 It consists of several image files and a a correspond `.plist` file for configuring the properties of the images.
