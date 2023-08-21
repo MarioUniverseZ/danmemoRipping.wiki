@@ -87,7 +87,7 @@ It consists of several image files and a a correspond `.plist` file for configur
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142816015969964085/image.png)
 
-* `character_outfit.body`: the full view of the portrait (only displays at half-length and no facial details)
+* `character_outfit.body`: the full view of the portrait (only displays at half-length and most of them don't have facial details)
 * `character_outfit.!body`: all available expressions for this portrait focusing on the face only
 
 If you want to use a specific portrait with individual expressions, it's better to cover the images manually.
