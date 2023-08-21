@@ -19,9 +19,11 @@ Consists of images for all drawable adventurers and assistants. Note that some o
 
 #### Filename Scheme
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142393929514364928/image.png)
-* gray: says it's a image set for drawable cards
+* gray: says it's a image set for drawable cards (**gac**ha)
 * red: no meaning
-* orange: adventurer or assistant. `1`=adventurer and `2`=assistant
+* orange: adventurer or assistant
+    * `1` = adventurer
+    * `2` = assistant
 * green: character number
 * blue: which card of the character
 
@@ -47,7 +49,7 @@ Consists of folders for all characters.
 #### Filename Scheme
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142407354676166758/image.png)
 
-* gray: says it's a image set for character when talking to each other
+* gray: says it's a image set for character when **tal**king to each other
 * red: no meaning
 * blue: character number
 
@@ -85,7 +87,7 @@ It consists of several image files and a a correspond `.plist` file for configur
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142816015969964085/image.png)
 
-* `character_outfit.body`: the full view of the portrait (only displays at half-length)
+* `character_outfit.body`: the full view of the portrait (only displays at half-length and no facial details)
 * `character_outfit.!body`: all available expressions for this portrait focusing on the face only
 
 If you want to use a specific portrait with individual expressions, it's better to cover the images manually.
