@@ -3,7 +3,7 @@
 
 # Path
 ## `\data\com.danmemo\files\contents\3\files\sound\voice`
-The folder classifies the character with 3 lower-case English letters, which is the same as [`2\files\character\novel_portrait`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits)'s.
+The folder classifies the character with 3 lower-case English letters, which is the same as [`2\files\character\novel_portrait`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits#2filescharacternovel_portrait)'s.
 
 (There are still few characters that I haven't identified yet. If you know something isn't here, drop a new post in the [issues](https://github.com/MarioUniverseZ/danmemoRipping/issues) tab)
 
