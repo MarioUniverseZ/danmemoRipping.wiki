@@ -22,4 +22,4 @@
 [English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Battle-Animation-Files) | [中文](https://github.com/MarioUniverseZ/danmemoRipping/wiki/%E6%88%B0%E9%AC%A5%E5%8B%95%E7%95%AB%E7%9B%B8%E9%97%9C)
 
 - Miscellaneous<br>
-[English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Miscellaneous) | 中文
+[English](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Miscellaneous) | [中文](https://github.com/MarioUniverseZ/danmemoRipping/wiki/%E5%85%B6%E4%BB%96%E9%9B%9C%E9%A0%85)
