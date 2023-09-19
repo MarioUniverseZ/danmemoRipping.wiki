@@ -3,9 +3,69 @@
 
 # Path
 ## `\data\com.danmemo\files\contents\3\files\sound\voice`
-The folder classifies the character with 3 lower-case English letters, which is the same as [`2\files\character\novel_portrait`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits#2filescharacternovel_portrait)'s.
+The folder classifies the character with 3 lower-case English letters, which is the same as [`2\files\character\novel_portrait`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits#2filescharacternovel_portrait)'s. (see [Appendix](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Voice-Files#appendix) at the bottom)
 
-(There are still few characters that I haven't identified yet. If you know something isn't here, drop a new post in the [issues](https://github.com/MarioUniverseZ/danmemoRipping/issues) tab)
+The filename scheme is `voice_*_*_[character]_[number].ogg`(mostly) but the *'s after the `voice` are pretty inconsistent and I don't wanna dive into it deeply so I just list something after the `voice`:<br>
+- `ba`
+    - `as`
+    - `pc`
+    - `spsexp11`
+- `cl`
+- `co`
+    - `b_touch`
+    - `d_greet`
+    - `h_touch`
+    - `m_greet`
+    - `n_greet`
+    - `change`
+    - `hold`
+    - `talk`
+- `co02`
+    - `b_touch`
+    - `d_greet`
+    - `h_touch`
+    - `m_greet`
+    - `n_greet`
+    - `hold`
+    - `talk`
+- `co03`
+    - `b_touch`
+    - `d_greet`
+    - `h_touch`
+    - `m_greet`
+    - `n_greet`
+    - `hold`
+    - `talk`
+- `ev`
+- `gen`
+- `main00`
+- `main01`
+- `pr`
+- `sys`
+    - `boxhit`
+    - `boxnohit`
+    - `fr`
+    - `gachahit`
+    - `item`
+    - `login`
+    - `pre`
+    - `st`
+    - `town`
+- `sys02`
+    - `town_talk`
+- `sys03`
+    - `town_talk`
+
+### `alarm`
+This stores all audio files dedicated for the alarm function. Locates in the `...\voice` folder.<br>
+The filename scheme is `voice_sys_alarm_[character]_[number].ogg`
+
+# ⚠️Note
+- Most of the minor characters(e.g. Alise Lovell) have only the `voice_sys` ones.
+- The appendix below is not fully completed which there are still few characters that I haven't identified yet. If you know something isn't here, drop a new post in the [issues](https://github.com/MarioUniverseZ/danmemoRipping/issues) tab.
+
+# Appendix
+## 3-Letter Character Classification
 
 ### a
 
@@ -14,7 +74,7 @@ The folder classifies the character with 3 lower-case English letters, which is 
 #### adn (Ariadne)
 
 #### ais (Ais Wallenstein)
-(Some of her voice files locate in `~\2\files\sound\voice\ais`)
+(Some of her voice files locate in `...\2\files\sound\voice\ais`)
 
 #### akr (Akari)
 
@@ -47,7 +107,7 @@ The folder classifies the character with 3 lower-case English letters, which is 
 ### b
 
 #### bel (Bell Cranel)
-(Some of his voice files locate in `~\2\files\sound\voice\bel`)
+(Some of his voice files locate in `...\2\files\sound\voice\bel`)
 
 #### bet (Bete Loga)
 
