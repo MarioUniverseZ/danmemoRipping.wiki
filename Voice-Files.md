@@ -58,8 +58,8 @@ The filename scheme is `voice_*_*_[character]_[number].ogg`(mostly) but the *'s 
     - `town_talk`
 ### `se`
 Sound effects for battle-and-story-related.
-### `alarm`
-This stores all audio files dedicated for the alarm function. Locates in the `...\voice` folder.<br>
+### `voice\alarm`
+This stores all audio files dedicated for the alarm function.<br>
 The filename scheme is `voice_sys_alarm_[character]_[number].ogg`
 
 # ⚠️Note
