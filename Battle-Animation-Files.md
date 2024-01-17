@@ -94,7 +94,7 @@ Then choose `File` -> `Export As...` and select the file type to `GIF` then hit 
 
 ![](https://cdn.discordapp.com/attachments/1106922465533366343/1142075060912394290/image.png)
 
-Leave `As Animation` checked, change delay to 30ms(the number you decided from the spine->gif website just now) and select frame disposal method to `One frame per layer(replace)` then hit `Export`.
+Leave `As Animation` checked, change delay to 30ms(the number you decided from the spine to gif conversion website just now) and select frame disposal method to `One frame per layer(replace)` then hit `Export`.
 
 The final output would look like this:
 
