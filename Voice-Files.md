@@ -2,7 +2,8 @@
 `.ogg` format.
 
 # Path
-## `\data\com.danmemo\files\contents\3\files\sound\voice`
+## `\data\com.danmemo\files\contents\3\files\sound`
+### `voice`
 The folder classifies the character with 3 lower-case English letters, which is the same as [`2\files\character\novel_portrait`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits#2filescharacternovel_portrait)'s. (see [Appendix](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Voice-Files#appendix) at the bottom)
 
 The filename scheme is `voice_*_*_[character]_[number].ogg`(mostly) but the *'s after the `voice` are pretty inconsistent and I don't wanna dive into it deeply so I just list something after the `voice`:<br>
@@ -55,7 +56,8 @@ The filename scheme is `voice_*_*_[character]_[number].ogg`(mostly) but the *'s 
     - `town_talk`
 - `sys03`
     - `town_talk`
-
+### `se`
+Sound effects for battle-and-story-related.
 ### `alarm`
 This stores all audio files dedicated for the alarm function. Locates in the `...\voice` folder.<br>
 The filename scheme is `voice_sys_alarm_[character]_[number].ogg`
