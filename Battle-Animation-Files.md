@@ -8,12 +8,12 @@ Consists of 3 files: `.png`, `.atlas` and `.skel`.
 ## `\data\com.danmemo\files\contents\4\files\spine`
 The `4\files\spine` folder contains these subfolders:
 
-### `spine\characterSpine`
+### `characterSpine`
 Contains battle animation files for all controllable characters. The filename structure is the same as [`3\files\character`](https://github.com/MarioUniverseZ/danmemoRipping/wiki/Card-Portraits#character-number-table)'s.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142085478556901448/helga_idle_action.gif)
 
-### `spine\enemySpine`
+### `enemySpine`
 Contains basic battle animation files from enemies.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1143013636663677030/spider.gif?width=375&height=255)
@@ -30,7 +30,7 @@ Contains basic battle animation files from enemies.
 * green: enemy number (different from the character number)
 * yellow: which species or outfit of the enemy
 
-### `spine\realCharacterSpine`
+### `realCharacterSpine`
 Contains 2D animation files used in `INTERACT` section and the profile.
 
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142045314040205424/image.png?width=854&height=480)
@@ -51,7 +51,7 @@ Contains extended battle animation files from enemies. (Notice that the number a
 ![](https://media.discordapp.net/attachments/1106922465533366343/1142084762882809966/dark.gif?width=465&height=485)<br>
 (yes, this one is in `enemySpine` folder)
 
-Filename scheme is the same as `spine\enemySpine`'s.
+Filename scheme is the same as `4\files\spine\enemySpine`'s.
 
 # Exporting animation as image files
 ## Exporting image with transparent background
