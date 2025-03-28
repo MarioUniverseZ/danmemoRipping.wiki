@@ -51,7 +51,7 @@ stickers used in the Familia section while chatting.
 image elements used in the Poker section.
 
 ## `8\files\review`
-![](https://media.discordapp.net/attachments/1106922465533366343/1153169569117118525/image.png?width=355&height=275)
+![image](https://github.com/user-attachments/assets/79031f4e-2da0-428f-8109-212e482b58a5)
 
 ## `cache`
 Event-related image files showed in the top left of the main screen(street).
